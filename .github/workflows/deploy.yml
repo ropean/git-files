@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: cloudflare-pages
-      url: https://git.cmss.io
+      url: https://gf.ropean.org
     permissions:
       contents: read
       deployments: write

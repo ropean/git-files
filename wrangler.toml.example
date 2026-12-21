@@ -4,7 +4,7 @@ compatibility_flags = ["nodejs_compat"]
 pages_build_output_dir = "./build/client"
 
 [vars]
-PUBLIC_ORIGIN = "https://git.cmss.io"
+PUBLIC_ORIGIN = "https://gf.ropean.org"
 IS_DEBUG      = "FALSE"
 
 # --- OIDC / SSO (@ropean/sso-client — see https://sc.ropean.org/docs/sso-flow.md) ---
