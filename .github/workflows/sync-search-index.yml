@@ -53,7 +53,7 @@ jobs:
           GIT_GITHUB_TOKEN: ${{ secrets.GIT_GITHUB_TOKEN }}
           GIT_GITLAB_OWNER: ${{ secrets.GIT_GITLAB_OWNER }}
           GIT_GITLAB_TOKEN: ${{ secrets.GIT_GITLAB_TOKEN }}
-          SEARCH_API_BASE_URL: ${{ secrets.SEARCH_API_BASE_URL }}
+          SEARCH_API_BASE_URL: ${{ vars.SEARCH_API_BASE_URL }}
           SEARCH_API_KEY_ID: ${{ secrets.SEARCH_API_KEY_ID }}
           SEARCH_API_PRIVATE_KEY: ${{ secrets.SEARCH_API_PRIVATE_KEY }}
         run: pnpm run sync-search
